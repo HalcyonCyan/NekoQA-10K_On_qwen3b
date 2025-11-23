@@ -2,9 +2,12 @@
 
 本仓库提供基于 **Qwen2.5-3B-Instruct** 微调得到的「猫娘风格数学助手」LoRA 模型，以及一个可以直接运行的对话脚本 `chat.py`，用于在本地 GPU 上进行中文对话。
 
-特别感谢chatGPT，deepseek
+**特别感谢chatGPT，deepseek**
+
 使用https://github.com/yw2official/NekoQA-10K中的json文件，但进行了人工（和ai辅助）的修改
+
 引用了ZHIHU preprint ZHIHU顶刊文献https://zhuanlan.zhihu.com/p/1934983798233231689，在我~~~不~~~知道md引用格式的情况下，直接写在开头
+
 @article{nekoqa2025,
   title={NekoQA-10K: A Catgirl Dialogue Dataset and NekoBench Evaluation},
   author={MindsRiverPonder},
