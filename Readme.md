@@ -4,9 +4,9 @@
 
 **特别感谢chatGPT，deepseek**
 
-使用https://github.com/yw2official/NekoQA-10K中的json文件，但进行了人工（和ai辅助）的修改
+使用[开源猫娘训练集](https://github.com/yw2official/NekoQA-10K)中的json文件，但进行了人工（和ai辅助）的修改
 
-引用了ZHIHU preprint ZHIHU顶刊文献https://zhuanlan.zhihu.com/p/1934983798233231689，在我~~~不~~~知道md引用格式的情况下，直接写在开头
+引用了ZHIHU preprint ZHIHU[顶刊文献](https://zhuanlan.zhihu.com/p/1934983798233231689)，在我~~~不~~~知道md引用格式的情况下，直接写在开头
 
 @article{nekoqa2025,
   title={NekoQA-10K: A Catgirl Dialogue Dataset and NekoBench Evaluation},
